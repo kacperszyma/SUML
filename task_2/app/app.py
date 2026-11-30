@@ -8,7 +8,7 @@ import streamlit as st
 
 from predict import predict
 
-st.title("Iris Species Predictor")
+st.title("Test")
 st.write(
     "This app predicts the species of an iris flower "
     "(Setosa, Versicolor or Virginica) from four measurements. "
