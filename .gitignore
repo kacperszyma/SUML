@@ -10,3 +10,8 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
+
+# MLflow local tracking store (created by `mlflow server`)
+mlflow.db
+mlartifacts/
+mlruns/

@@ -5,8 +5,8 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install -r requirements.txt
 
+# app/ also contains model.joblib and model_meta.json from train_model.py.
 COPY app/ ./app/
-COPY model.joblib .
 
 EXPOSE 8501
 

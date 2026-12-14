@@ -1,0 +1,5 @@
+# Training and experiment tracking (train_model.py, mlflow server).
+# The Docker image and CI install only requirements.txt: the app does not need MLflow.
+-r requirements.txt
+mlflow==3.18.1
+matplotlib==3.11.2
